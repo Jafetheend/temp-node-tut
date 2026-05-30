@@ -1,0 +1,109 @@
+
+p {
+  margin: 0;
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: 200px 200px 200px;
+  column-gap: 20px;
+  padding-left: 300px;
+}
+
+.profile-picture {
+  width: 100%;
+}
+
+.mutual-friends {
+  display: grid;
+  grid-template-columns: 50px 1fr;
+  column-gap: 5px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.channel-pic {
+  width: 100%;
+  vertical-align: middle;
+}
+
+.friend-button {
+  background-color: rgb(24, 119, 242);
+  color: white;
+  border: none;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 20px;
+  padding-right: 20px;
+  border-radius: 4px;
+  font-size: 16px;
+  margin-left: 8px;
+  margin-bottom: 10px;
+}
+
+.flexbox {
+  height: 300px;
+  width: 600px;
+  display: flex;
+  flex-direction: row;
+}
+
+.middle {
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.picture-profile {
+  width: 100%;
+}
+
+.friend-division {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.friend-text {
+  flex: 1;
+}
+
+.sidebar-1 {
+  position: fixed;
+  left: 0px;
+  bottom: 0px;
+  top: 0px;
+  width: 90px;
+  background-color: black;
+}
+
+.sidebar-icon {
+  width: 60px;
+  border-radius: 30px;
+  margin-top: 10px;
+  margin-left: 10px;
+}
+
+.sidebar-2 {
+  position: fixed;
+  left: 90px;
+  bottom: 0px;
+  top: 0px;
+  width: 140px;
+  background-color: grey;
+  flex-direction: column;
+  padding-top: 15px;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.options {
+  margin-bottom: 16px;
+}
